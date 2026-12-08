@@ -1,0 +1,270 @@
+{
+  "version": "1.0.0",
+  "description": "Nature- and fruit-inspired 4-role UI color palettes with semantic web tokens and WCAG contrast guidance.",
+  "palettes": [
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "category": "fruit",
+      "mood": ["crisp", "editorial", "trustworthy", "scientific"],
+      "best_for": ["portfolios", "SaaS", "data apps", "editorial landing pages"],
+      "swatches": {
+        "blue_skin": { "label": "Blue (Skin)", "hex": "#0E2463" },
+        "cornflower_skin": { "label": "Cornflower (Skin)", "hex": "#588DCF" },
+        "periwinkle_bloom": { "label": "Periwinkle (Bloom)", "hex": "#BDCCF9" },
+        "pearl_flesh": { "label": "Pearl (Flesh)", "hex": "#EEEFEA" }
+      },
+      "tokens": {
+        "bg": "#EEEFEA",
+        "surface": "#BDCCF9",
+        "ink": "#0E2463",
+        "muted": "#334C8A",
+        "accent": "#0E2463",
+        "accent_ink": "#EEEFEA",
+        "highlight": "#588DCF"
+      }
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "category": "fruit",
+      "mood": ["fresh", "energetic", "human", "modern"],
+      "best_for": ["HR/people tools", "wellness", "startup launches", "climate tech"],
+      "swatches": {
+        "lime_flesh": { "label": "Lime Green (Flesh)", "hex": "#94DD08" },
+        "pistachio_flesh": { "label": "Pistachio (Flesh)", "hex": "#C2DD83" },
+        "champagne_core": { "label": "Champagne (Core)", "hex": "#FCEDCD" },
+        "walnut_seeds": { "label": "Walnut (Seeds)", "hex": "#795844" }
+      },
+      "tokens": {
+        "bg": "#FCEDCD",
+        "surface": "#C2DD83",
+        "ink": "#2E2118",
+        "muted": "#795844",
+        "accent": "#795844",
+        "accent_ink": "#FCEDCD",
+        "highlight": "#94DD08"
+      }
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate",
+      "category": "fruit",
+      "mood": ["dramatic", "editorial", "rich", "literary"],
+      "best_for": ["cultural sites", "magazines", "art portfolios", "boutique brands"],
+      "swatches": {
+        "burgundy_rind": { "label": "Burgundy (Rind)", "hex": "#5C102D" },
+        "carmine_seeds": { "label": "Carmine (Seeds)", "hex": "#A9002D" },
+        "sand_pith": { "label": "Sand (Pith)", "hex": "#F6E6BE" },
+        "black_plum_rind": { "label": "Black Plum (Rind)", "hex": "#260514" }
+      },
+      "tokens": {
+        "bg": "#F6E6BE",
+        "surface": "#EAD5A5",
+        "ink": "#260514",
+        "muted": "#5C102D",
+        "accent": "#A9002D",
+        "accent_ink": "#F6E6BE",
+        "highlight": "#5C102D"
+      }
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "category": "fruit",
+      "mood": ["warm", "inviting", "craft", "energetic"],
+      "best_for": ["food & beverage", "ecommerce", "warm product showcases"],
+      "swatches": {
+        "gold_flesh": { "label": "Gold (Flesh)", "hex": "#F5A608" },
+        "orange_skin": { "label": "Orange (Skin)", "hex": "#D87104" },
+        "vanilla_interior": { "label": "Vanilla (Interior)", "hex": "#F9F2D7" },
+        "espresso_pit": { "label": "Espresso (Pit)", "hex": "#371A0B" }
+      },
+      "tokens": {
+        "bg": "#F9F2D7",
+        "surface": "#F2E4B8",
+        "ink": "#371A0B",
+        "muted": "#7A461C",
+        "accent": "#371A0B",
+        "accent_ink": "#F9F2D7",
+        "highlight": "#F5A608"
+      }
+    },
+    {
+      "id": "dragonfruit",
+      "name": "Dragonfruit",
+      "category": "fruit",
+      "mood": ["bold", "electric", "expressive", "high-contrast"],
+      "best_for": ["creative agencies", "campaigns", "events", "statement portfolios"],
+      "swatches": {
+        "lime_tips": { "label": "Lime Green (Tips)", "hex": "#C8FA20" },
+        "hot_pink_flesh": { "label": "Hot Pink (Flesh)", "hex": "#DA0175" },
+        "ivory_interior": { "label": "Ivory (Interior)", "hex": "#FCF8EC" },
+        "charcoal_seeds": { "label": "Charcoal (Seeds)", "hex": "#201D22" }
+      },
+      "tokens": {
+        "bg": "#FCF8EC",
+        "surface": "#F3ECE0",
+        "ink": "#201D22",
+        "muted": "#564E58",
+        "accent": "#DA0175",
+        "accent_ink": "#FCF8EC",
+        "highlight": "#C8FA20"
+      }
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "category": "fruit",
+      "mood": ["approachable", "warm", "playful", "tactile"],
+      "best_for": ["consumer apps", "DTC brands", "hospitality", "creator sites"],
+      "swatches": {
+        "vermilion_flesh": { "label": "Vermilion (Flesh)", "hex": "#F14222" },
+        "peach_skin": { "label": "Peach (Skin)", "hex": "#F5A278" },
+        "seashell_interior": { "label": "Seashell (Interior)", "hex": "#FDF1E1" },
+        "cocoa_pit": { "label": "Cocoa (Pit)", "hex": "#3A231F" }
+      },
+      "tokens": {
+        "bg": "#FDF1E1",
+        "surface": "#F5A278",
+        "ink": "#3A231F",
+        "muted": "#6E443C",
+        "accent": "#C92E12",
+        "accent_ink": "#FDF1E1",
+        "highlight": "#F14222"
+      }
+    },
+    {
+      "id": "passionfruit",
+      "name": "Passionfruit",
+      "category": "fruit",
+      "mood": ["confident", "vibrant", "contrast-rich", "modern"],
+      "best_for": ["product marketing", "consumer wellness", "fintech", "SaaS"],
+      "swatches": {
+        "aubergine_skin": { "label": "Aubergine (Skin)", "hex": "#471068" },
+        "golden_pulp": { "label": "Golden Yellow (Pulp)", "hex": "#F5BF20" },
+        "ecru_rind": { "label": "Ecru (Rind)", "hex": "#F7F5E0" },
+        "umber_seeds": { "label": "Umber (Seeds)", "hex": "#271209" }
+      },
+      "tokens": {
+        "bg": "#F7F5E0",
+        "surface": "#F5BF20",
+        "ink": "#271209",
+        "muted": "#5E3F2E",
+        "accent": "#471068",
+        "accent_ink": "#F7F5E0",
+        "highlight": "#F5BF20"
+      }
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "category": "fruit",
+      "mood": ["athletic", "botanical", "sharp", "outdoors"],
+      "best_for": ["outdoor gear", "sustainability", "education", "scientific portals"],
+      "swatches": {
+        "yellow_peel": { "label": "Yellow (Peel)", "hex": "#FAE20B" },
+        "butter_flesh": { "label": "Butter (Flesh)", "hex": "#FDF0C6" },
+        "olive_leaves": { "label": "Olive (Leaves)", "hex": "#045E33" },
+        "chestnut_pith": { "label": "Chestnut (Pith)", "hex": "#6F4735" }
+      },
+      "tokens": {
+        "bg": "#FDF0C6",
+        "surface": "#EFE0AD",
+        "ink": "#033B20",
+        "muted": "#6F4735",
+        "accent": "#045E33",
+        "accent_ink": "#FDF0C6",
+        "highlight": "#FAE20B"
+      }
+    },
+    {
+      "id": "grape",
+      "name": "Grape",
+      "category": "fruit",
+      "mood": ["sleek", "modern", "tech-forward", "saturated"],
+      "best_for": ["AI tools", "consumer hardware", "ecommerce", "modern SaaS"],
+      "swatches": {
+        "deep_violet_skin": { "label": "Deep Violet (Skin)", "hex": "#400157" },
+        "orchid_skin": { "label": "Orchid (Skin)", "hex": "#851FAF" },
+        "lilac_bloom": { "label": "Lilac (Bloom)", "hex": "#ECBDFC" },
+        "magnolia_flesh": { "label": "Magnolia (Flesh)", "hex": "#F1E8FD" }
+      },
+      "tokens": {
+        "bg": "#F1E8FD",
+        "surface": "#ECBDFC",
+        "ink": "#2C013D",
+        "muted": "#5B2A70",
+        "accent": "#851FAF",
+        "accent_ink": "#F1E8FD",
+        "highlight": "#400157"
+      }
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "category": "fruit",
+      "mood": ["kinetic", "high-contrast", "sporty", "decisive"],
+      "best_for": ["performance brands", "automotive/hardware", "bold landing pages"],
+      "swatches": {
+        "scarlet_skin": { "label": "Scarlet (Skin)", "hex": "#BB0221" },
+        "rose_pink_flesh": { "label": "Rose Pink (Flesh)", "hex": "#F483A7" },
+        "floral_white_core": { "label": "Floral White (Core)", "hex": "#FCF8ED" },
+        "green_leaves": { "label": "Green (Leaves)", "hex": "#244F1A" }
+      },
+      "tokens": {
+        "bg": "#FCF8ED",
+        "surface": "#F3EBDC",
+        "ink": "#1D2419",
+        "muted": "#244F1A",
+        "accent": "#BB0221",
+        "accent_ink": "#FCF8ED",
+        "highlight": "#F483A7"
+      }
+    },
+    {
+      "id": "azurite-quartz",
+      "name": "Azurite & Quartz",
+      "category": "scientific-mineral",
+      "mood": ["analytical", "calm", "authoritative", "clean"],
+      "best_for": ["chemistry portfolios", "pharma R&D", "AI/ML research sites"],
+      "swatches": {
+        "azurite_deep": { "label": "Azurite (Crystal)", "hex": "#163056" },
+        "copper_teal": { "label": "Malachite Teal (Mineral)", "hex": "#0F766E" },
+        "mist_feldspar": { "label": "Mist (Feldspar)", "hex": "#E6EEF4" },
+        "quartz_ground": { "label": "Quartz (Ground)", "hex": "#F8FAFC" }
+      },
+      "tokens": {
+        "bg": "#F8FAFC",
+        "surface": "#E6EEF4",
+        "ink": "#163056",
+        "muted": "#475E78",
+        "accent": "#0F766E",
+        "accent_ink": "#F8FAFC",
+        "highlight": "#163056"
+      }
+    },
+    {
+      "id": "eucalyptus-bark",
+      "name": "Eucalyptus & Bark",
+      "category": "botanical",
+      "mood": ["scholarly", "sustainable", "grounded", "organic"],
+      "best_for": ["environmental chemistry", "materials science", "academic labs"],
+      "swatches": {
+        "ironbark_dark": { "label": "Ironbark (Trunk)", "hex": "#1E2A23" },
+        "eucalyptus_leaf": { "label": "Eucalyptus (Leaf)", "hex": "#2E6F5E" },
+        "sage_mist": { "label": "Sage (Dust)", "hex": "#DCE7E1" },
+        "linen_pulp": { "label": "Linen (Pulp)", "hex": "#F6F7F2" }
+      },
+      "tokens": {
+        "bg": "#F6F7F2",
+        "surface": "#DCE7E1",
+        "ink": "#1E2A23",
+        "muted": "#4B5E53",
+        "accent": "#2E6F5E",
+        "accent_ink": "#F6F7F2",
+        "highlight": "#2E6F5E"
+      }
+    }
+  ]
+}
